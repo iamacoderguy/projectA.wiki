@@ -1,1 +1,0 @@
-For updating day by day notes
