@@ -10,3 +10,6 @@
 ### Templates
 * [Project Poster](https://github.com/iamacoderguy/projectA/wiki/Template.ProjectPoster)
 * [Feature subtasks](https://github.com/iamacoderguy/projectA/wiki/Template.FeatureSubtasks)
+
+### Knowledge sharing
+* [FAQs](https://github.com/iamacoderguy/projectA/wiki/FAQs)
