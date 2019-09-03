@@ -4,7 +4,7 @@
 * [Day 4](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day4)
 * [Day 9](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day9)
 * [Day 15](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day15)
-* [Day 19](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day19)
+* [Day 20](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day20)
 * [Day 24](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day24)
 
 ### Templates
