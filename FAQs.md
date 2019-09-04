@@ -8,3 +8,17 @@ recap:
 1. Delete the node_modules folder.
 1. Run npm cache clean --force in terminal.
 1. Run npm install.
+
+Q2. How to deploy?
+
+A2. https://az-projecta.herokuapp.com/
+
+Buildpack v161
+```
+heroku git:remote -a az-projecta
+git subtree push --prefix server heroku master
+```
+
+Q3. How to generate APIs documentation?
+
+A3. from server/, run the cmd `apidoc -i routes/ -o public/apidoc/`
