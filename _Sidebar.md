@@ -6,6 +6,7 @@
 * [Day 15](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day15)
 * [Day 20](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day20)
 * [Day 24](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day24)
+* [Day 30](https://github.com/iamacoderguy/projectA/wiki/ProjectDiary.Day30)
 
 ### Templates
 * [Project Poster](https://github.com/iamacoderguy/projectA/wiki/Template.ProjectPoster)
